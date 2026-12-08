@@ -46,6 +46,9 @@
       <action type="update" dev="sseifert">
         Enable rendering of changes reports in HTML format again by reconfiguring maven-changes-plugin 3.0.0-M3.
       </action>
+      <action type="update" dev="sseifert">
+        Site: Generate last published date based on the last Git commit timestamp.
+      </action>
     </release>
 
     <release version="6" date="2019-09-30">
